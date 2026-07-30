@@ -19,3 +19,7 @@ Cloudflare Pages settings:
 ## Waitlist form
 The current form opens a pre-addressed email to `info@dotbox.app`.
 Later, it can be connected to Mailchimp, ConvertKit, Formspree, or a Cloudflare Pages Function.
+
+
+## Version 2
+Added the founders photo, expanded About Us story, individual bios, and Our Promise section.
