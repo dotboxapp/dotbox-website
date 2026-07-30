@@ -23,3 +23,7 @@ Later, it can be connected to Mailchimp, ConvertKit, Formspree, or a Cloudflare 
 
 ## Version 2
 Added the founders photo, expanded About Us story, individual bios, and Our Promise section.
+
+
+## Version 3
+Added cache-busting query strings so the updated founder-section styles load immediately.
