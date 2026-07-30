@@ -27,3 +27,7 @@ Added the founders photo, expanded About Us story, individual bios, and Our Prom
 
 ## Version 3
 Added cache-busting query strings so the updated founder-section styles load immediately.
+
+
+## Version 4
+Moved the founder photo to the repository root to prevent folder-upload issues in GitHub.
